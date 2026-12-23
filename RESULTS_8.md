@@ -2,17 +2,17 @@
 
 Thomas Michael Chilzer Jr. · Claude (AI contributor) · 2026-12-23
 Predictions: PREDICTIONS_8.md (committed and pushed before the run, fdb9d08). Run: `python study8.py` (run8.log, results_8.json).
-Universe: every two-plane node on the fresh primes 127, 131, 139, 149, 151, 157, all starts. That is 59,856 same-prime pairs, and 356,608 nodes with ≥ 2 shared speaking ticks.
+Universe: every two-plane node on the fresh primes 127, 131, 139, 149, 151, 157, all starts. That is 59,856 same-prime pairs, and 356,608 nodes with ≥ 2 shared Hit ticks.
 
 ## Score: 4 of 5 (one of the 4 untested)
 
 | # | Prediction | Result | Verdict |
 |---|---|---|---|
-| M1 | Sector law: s′ = c·s − (c + k − 1)·p, and both speak ⇔ k ≡ 1 − c (mod 3) (theorem) | 59,856 pairs, every tick, 0 exceptions | **Pass** |
-| M2 | ×(±2) pairs never speak together (theorem) | 1,696 pairs, 0 shared speaking ticks | **Pass** |
+| M1 | Sector law: s′ = c·s − (c + k − 1)·p, and both Hit ⇔ k ≡ 1 − c (mod 3) (theorem) | 59,856 pairs, every tick, 0 exceptions | **Pass** |
+| M2 | ×(±2) pairs never Hit together (theorem) | 1,696 pairs, 0 shared Hit ticks | **Pass** |
 | M3 | The single-sector table, on the joined clock (theorem) | 3,732 pairs, 38,327 shared ticks, 0 exceptions | **Pass** |
-| M4 | Every 9-lock between different primes has exactly two words | **No lock of any kind occurred between different primes** here (their nodes share many speaking ticks) | **Pass, but untested**: true only because nothing tested it |
-| M5 | Every lock with > 6 shared speaking ticks is a ×(−1), ×(±3) or ×(±5) pair | 2,396 long locks; **312 are not**: pairs of 157 whose starts differ by ×(±29) or ×(±70), each locked at the 6 on 8 shared ticks | **Fail** |
+| M4 | Every 9-lock between different primes has exactly two words | **No lock of any kind occurred between different primes** here (their nodes share many Hit ticks) | **Pass, but untested**: true only because nothing tested it |
+| M5 | Every lock with > 6 shared Hit ticks is a ×(−1), ×(±3) or ×(±5) pair | 2,396 long locks; **312 are not**: pairs of 157 whose starts differ by ×(±29) or ×(±70), each locked at the 6 on 8 shared ticks | **Fail** |
 
 ## What the failure found
 

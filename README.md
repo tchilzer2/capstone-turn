@@ -25,6 +25,8 @@ This study does **not** try to derive the value of *h* from 1/7. It looks for th
 | The physical side (the shadow) | The structural side (the stone that casts it) |
 | Measured | Proved and counted |
 
+**Start here: [`THE_MODEL.md`](THE_MODEL.md)**, the whole model in one document, written for physicists and number theorists.
+
 The goal is a complete, cohesive model: how *h* follows from κ, and how κ ties into what the lab has already proved and run on IBM hardware. Then the model goes into the existing work and the Chilzer Quantum Lab site.
 
 ## Source
@@ -33,19 +35,21 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 
 ## What we have so far (2026-12-23)
 
+*Terms:* a **Hit** is a tick where 3 divides the reading s = p + r (the author's term from the 1/7 Explorer). A loop with no Hits is **silent**. The pre-registered prediction files of rounds 3, 7 and 8 say "speak" for "Hit"; they are left exactly as committed.
+
 **Round 1** (`PREDICTIONS.md` → `RESULTS.md`, 8 of 9 held)
 - **Pairing law (proved):** if any loop in a group carries the half-turn −1, no state can stand alone; every state has a mirror partner. Lone states exist only when no loop carries −1. This has the same shape as Kramers pairing for spin-½ particles, including the odd-count rule. It was checked on more than a million cases.
-- 11 and 13 have **silent loops** (never speak) and **active loops**.
+- 11 and 13 have **silent loops** (never Hit) and **active loops**.
 
 **Round 2** (`PREDICTIONS_2.md` → `RESULTS_2.md`, 9 of 10 held)
-- **The 3-6-9 roles (proved):** at the half-turn, the 3 (whether a tick speaks) never changes, the 6 (class bit) always flips, and the 9 (trit) has exactly one still point.
-- **Loop map:** primes whose own 1/p never speaks are 13, 73, 271, 9091 and 9901, each a factor of a small 10ⁿ ± 1 (1001, 10001, 99999, 100001, 1000001), the pattern of 1001 = 7 × 11 × 13. Silent loops occur more often than chance predicts (explained in round 3).
+- **The 3-6-9 roles (proved):** at the half-turn, the 3 (whether a tick is a Hit) never changes, the 6 (class bit) always flips, and the 9 (trit) has exactly one still point.
+- **Loop map:** primes whose own 1/p never Hits are 13, 73, 271, 9091 and 9901, each a factor of a small 10ⁿ ± 1 (1001, 10001, 99999, 100001, 1000001), the pattern of 1001 = 7 × 11 × 13. Silent loops occur more often than chance predicts (explained in round 3).
 - **On qubits:** the half-turn sign comes out as one certain bit after a quantum Fourier transform, and it was read correctly 93% of the time on a realistic simulation of an IBM device. A real-hardware run is pending the author's decision.
 
 **Round 3** (`PREDICTIONS_3.md` → `RESULTS_3.md`, 4 of 5 held)
 - **The 3-6-9 reading is the fraction's own running digit sum** (mod 9), proved and checked on 5.7 million steps. Every closed turn's digit sum is a multiple of 9.
-- **What each digit does:** 1, 4, 7 and 2, 5, 8 move the 3-level; within speaking runs, **3 and 6 turn the 9-level and 9 (and 0) hold it**.
-- **Silent loops explained:** 4 of the 10 digits hold, so the speaking state is sticky. A model with no fitted numbers predicts the silent share on unseen primes up to 10 million. Loops that always speak are written only in 0, 3, 6, 9.
+- **What each digit does:** 1, 4, 7 and 2, 5, 8 move the 3-level; within runs of Hits, **3 and 6 turn the 9-level and 9 (and 0) hold it**.
+- **Silent loops explained:** 4 of the 10 digits hold, so the Hit state is sticky. A model with no fitted numbers predicts the silent share on unseen primes up to 10 million. Loops that Hit on every tick are written only in 0, 3, 6, 9.
 
 **Round 4** (`PREDICTIONS_4.md` → `RESULTS_4.md`, 10 of 10 held; most items were proved theorems checked by code)
 - **The joined turn:** on a Hit, the 6 and the 9 form one 6-step clock (2 × 3), the same split as the 1/7 turn. All six positions are used equally, and the half-turn pairs them.
@@ -68,7 +72,7 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - The failed prediction showed that long locks also come from loops whose starts differ by ×3 or ×5.
 
 **Round 8** (`PREDICTIONS_8.md` → `RESULTS_8.md`, 4 of 5 held (one of them untested), on primes not used before)
-- **The Family Multiplier Law (proved, 0 exceptions):** two loops of one prime whose starts differ by ×c are tied by s′ = c·s − (c + k − 1)·p, sector by sector. ×(−1), ×(±3) and ×(±5) tie every start of every prime by one fixed relation, splitting the half-turn into its 6-part (×−5) and its 9-part (×5). ×2 pairs never speak together. The tick is the ×10 case, which gives back the hold digits.
+- **The Family Multiplier Law (proved, 0 exceptions):** two loops of one prime whose starts differ by ×c are tied by s′ = c·s − (c + k − 1)·p, sector by sector. ×(−1), ×(±3) and ×(±5) tie every start of every prime by one fixed relation, splitting the half-turn into its 6-part (×−5) and its 9-part (×5). ×2 pairs never Hit together. The tick is the ×10 case, which gives back the hold digits.
 - **What causes the locks:** counting (two words always lie on a line), the universal family multipliers, and loop-specific multipliers (the failed prediction: for 157, ×29 and ×70 lock every start in the loop of 1/157 and none in the other loop).
 
 **All results, named and credited:** see [`LAWS.md`](LAWS.md).
@@ -87,6 +91,7 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS_6.md`, `RESULTS_6.md`, `study6.py` | Round 6 |
 | `PREDICTIONS_7.md`, `RESULTS_7.md`, `study7.py` | Round 7 and the full re-check (`explore/independent_check.py`) |
 | `PREDICTIONS_8.md`, `RESULTS_8.md`, `study8.py` | Round 8 (`explore/sector_law.py` is its exploratory census) |
+| `THE_MODEL.md` | The cohesive model: what κ is, the laws, the tie to Planck's constant, what is new, open questions and tests |
 | `LAWS.md` | The register of laws, with credit and new-vs-borrowed |
 | `results*.json`, `explore_after.json`, `run*.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |

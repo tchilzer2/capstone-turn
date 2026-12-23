@@ -18,7 +18,7 @@ Run 2026-12-23, after the predictions were committed (commit 524c3c3). Code: stu
 
 ### Why B5 failed
 
-I assumed 11 has one loop. It has **five**: {1, 10} and {4, 7} Hit on every tick, while {2, 9}, {3, 8} and {5, 6} **never** Hit. So 3 of every 5 family nodes are silenced by 11. When 11 speaks, **96 of 144 = exactly 2/3** of the nodes are two-state, which is what the hand reasoning gave. The miss was in my picture of 11, not in the structure.
+I assumed 11 has one loop. It has **five**: {1, 10} and {4, 7} Hit on every tick, while {2, 9}, {3, 8} and {5, 6} **never** Hit. So 3 of every 5 family nodes are silenced by 11. When 11 Hits, **96 of 144 = exactly 2/3** of the nodes are two-state, which is what the hand reasoning gave. The miss was in my picture of 11, not in the structure.
 
 Like 13 (one silent loop, one active loop), **11 has silent and active loops.** In the 1001 family, which loop you choose matters as much as which prime.
 

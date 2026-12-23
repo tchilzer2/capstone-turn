@@ -26,26 +26,26 @@ The lab's reading at the 9-level is the **running digit sum** (the digital root)
 
 | Digits | Effect on the reading |
 |---|---|
-| 1, 4, 7 | Move the 3-level one way (speaking ↔ silent) |
+| 1, 4, 7 | Move the 3-level one way (Hit ↔ no Hit) |
 | 2, 5, 8 | Move it the other way |
-| **3** | Keep it speaking; **turn** the 9-level one step |
-| **6** | Keep it speaking; **turn** the 9-level the other way |
-| **9** and 0 | Keep it speaking; **hold** the 9-level still |
+| **3** | Keep the Hit; **turn** the 9-level one step |
+| **6** | Keep the Hit; **turn** the 9-level the other way |
+| **9** and 0 | Keep the Hit; **hold** the 9-level still |
 
 This is the "369 Logic Gate" of the March 2026 notebook, now exact: the 3 and the 6 turn, and the 9 holds.
 
 ### 3. Silent, partial and full loops
 
-- **Full loops** (always speaking) are written **only** in the digits 0, 3, 6, 9: 1/11 = 0.0909…, 4/11 = 0.3636…, 1/101 = 0.00990099…
+- **Full loops** (a Hit on every tick) are written **only** in the digits 0, 3, 6, 9: 1/11 = 0.0909…, 4/11 = 0.3636…, 1/101 = 0.00990099…
 - **Silent loops** are mostly holding: 58% hold digits, against 40% in partial loops.
-- Because 4 of the 10 digits hold, the speaking state is "sticky". That is why silent loops are more common than chance (the open question from round 2). The holding walk, with **no fitted numbers**, predicts the silent share on primes up to 10 million that were never looked at, to within 0.011 at every loop length.
+- Because 4 of the 10 digits hold, the Hit state is "sticky". That is why silent loops are more common than chance (the open question from round 2). The holding walk, with **no fitted numbers**, predicts the silent share on primes up to 10 million that were never looked at, to within 0.011 at every loop length.
 - A Hit is followed by a Hit exactly 40% of the time: the share of hold digits, 4 out of 10.
 
 ## What it means for the Capstone Turn (κ)
 
 One closed turn of a family loop now has a complete internal account at all three levels:
-- **3 decides:** whether a tick speaks, moved only by the non-3-6-9 digits.
-- **6 flips:** the half-turn −1, which forces pairing (round 1). Within speaking runs, the 6 turns the 9-level.
+- **3 decides:** whether a tick is a Hit, moved only by the non-3-6-9 digits.
+- **6 flips:** the half-turn −1, which forces pairing (round 1). Within runs of Hits, the 6 turns the 9-level.
 - **9 holds and closes:** the still point of the half-turn (round 2), the digit that holds the 9-level, and the closing law (every turn's digit sum is a multiple of 9).
 
 Next: put the three levels together as one object (the 6 = 2 × 3 split of the 1/7 turn: the half-turn of order 2 and the third-turn of order 3) and look for what that object predicts beyond the half-turn sign.

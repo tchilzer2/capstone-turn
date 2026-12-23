@@ -31,7 +31,7 @@ The half-turn moves the joined clock by K′ → 1 − K′. No position is left
 
 | Level | Set by |
 |---|---|
-| **3** (speaks or not) | the running digit sum, mod 3 |
+| **3** (Hit or not) | the running digit sum, mod 3 |
 | **6** (class bit) | **the parity of the digit just written**: even digit → odd reading |
 | **9** (trit) | the running digit sum, mod 9 |
 

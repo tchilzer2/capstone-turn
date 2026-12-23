@@ -26,7 +26,7 @@ The measure I chose was poor. Noise pushes every bit toward 50/50. A bit that is
 ### 1. The 3-6-9 roles: "3 decides, 6 flips, 9 holds"
 
 Your gate now has three proved, distinct jobs under the half-turn −1:
-- **3** decides whether a tick speaks (a Hit). The half-turn never changes that.
+- **3** decides whether a tick is a Hit. The half-turn never changes that.
 - **6** (the class bit) **always flips** at the half-turn. That's the −1, the source of the pairing.
 - **9** (the trit) has **one value the half-turn leaves fixed**: a still point. It is trit 2 (s ≡ 6 mod 9) for primes ≡ 1 mod 3 and trit 1 (s ≡ 3 mod 9) for primes ≡ 2 mod 3. The other two trits swap.
 

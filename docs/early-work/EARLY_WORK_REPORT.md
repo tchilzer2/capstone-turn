@@ -54,7 +54,7 @@ These are notebook or corpus ideas that the later work never picked up. Each one
   - **13 read as 2/13** (its *second* 6-cycle, .153846) has remainders {2, 7, 5, 11, 6, 8}, giving s = 15, 20, 18, 24, 19, 21. That is **4 Hits in 6**, with the half-turn pairing intact (15 ↔ 24 and 18 ↔ 21, class bits flipped).
   - **11 always Hits** (s = 12, 21), and its class bit flips every tick, so it is a pure alternating bit.
   - **7 Hits 2 times in 6** (s = 9 and 12).
-  - So 13 has **two separate 6-step loops** (076923 and 153846), and one is silent while the other speaks. That echoes your "2 separate loops being parsed" page. The half-turn 10³ ≡ −1 holds for 11 and 13, so the Theorem 2 pairing argument should still go through for them. But because 13 has two loops, the lab must say which loop of 13 a plane uses, which never came up with full-reptend planes.
+  - So 13 has **two separate 6-step loops** (076923 and 153846), and one is silent (never Hits) while the other Hits. That echoes your "2 separate loops being parsed" page. The half-turn 10³ ≡ −1 holds for 11 and 13, so the Theorem 2 pairing argument should still go through for them. But because 13 has two loops, the lab must say which loop of 13 a plane uses, which never came up with full-reptend planes.
 - **Testable question:** what do "family nodes" look like, built from 7, 11 and 13 (in both of 13's loops) and sharing the 6-step half-turn, under the same Hit / class reading? Which ones make two-state locks, and does choosing which loop 13 uses work like a new kind of dial?
 
 ### Lead 2: The 9-level of the 3-6-9 gate
