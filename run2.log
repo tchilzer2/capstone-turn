@@ -1,0 +1,57 @@
+{
+ "S1a": true,
+ "S1a_violations": 0,
+ "S1b": true,
+ "S1c": true,
+ "main_loop_silent_primes": [
+  13,
+  73,
+  271,
+  9091,
+  9901
+ ],
+ "S2a": true,
+ "S2b_frac": 0.6215525114155251,
+ "S2b": true,
+ "S2c_frac": 0.34773869346733666,
+ "S2c": true,
+ "S2_detail": {
+  "sh_pos": 5475,
+  "sh_trit_odd": 3403,
+  "a_viol": 0
+ },
+ "S3_nodes": 19144,
+ "S3_unique_circuits": 340,
+ "S3a": true,
+ "S3a_violations": 0,
+ "S3b_mean": 0.9323852941176471,
+ "S3b": true,
+ "S3c_means": {
+  "sigma_minus": 0.9219029411764706,
+  "sigma_plus": 0.9428676470588236,
+  "n_minus": 170,
+  "n_plus": 170
+ },
+ "S3c": true,
+ "S3d_frac": 0.011904761904761904,
+ "S3d": false,
+ "S3_by_n": {
+  "1": {
+   "circuits": 4,
+   "mean_correct": 0.9724999999999999
+  },
+  "2": {
+   "circuits": 16,
+   "mean_correct": 0.950125
+  },
+  "3": {
+   "circuits": 128,
+   "mean_correct": 0.9559296875000001
+  },
+  "4": {
+   "circuits": 192,
+   "mean_correct": 0.914375
+  }
+ }
+}
+[{"T": 4, "loops": 25, "silent_obs": 0.48, "model": 0.4444, "ok": true}, {"T": 5, "loops": 62, "silent_obs": 0.1613, "model": 0.1317, "ok": true}, {"T": 7, "loops": 698, "silent_obs": 0.0745, "model": 0.0585, "ok": true}, {"T": 8, "loops": 26, "silent_obs": 0.2308, "model": 0.1975, "ok": true}, {"T": 10, "loops": 909, "silent_obs": 0.1749, "model": 0.1317, "ok": true}, {"T": 12, "loops": 825, "silent_obs": 0.1382, "model": 0.0878, "ok": true}, {"T": 20, "loops": 177, "silent_obs": 0.0339, "model": 0.0173, "ok": true}, {"T": 21, "loops": 94, "silent_obs": 0.0, "model": 0.0002, "ok": true}, {"T": 22, "loops": 586, "silent_obs": 0.0137, "model": 0.0116, "ok": true}, {"T": 26, "loops": 33, "silent_obs": 0.0303, "model": 0.0051, "ok": true}, {"T": 27, "loops": 28, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 29, "loops": 110, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 30, "loops": 87, "silent_obs": 0.0, "model": 0.0023, "ok": true}, {"T": 31, "loops": 90, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 32, "loops": 89, "silent_obs": 0.0112, "model": 0.0015, "ok": true}, {"T": 34, "loops": 121, "silent_obs": 0.0, "model": 0.001, "ok": true}, {"T": 41, "loops": 32, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 42, "loops": 67, "silent_obs": 0.0, "model": 0.0002, "ok": true}, {"T": 46, "loops": 59, "silent_obs": 0.0, "model": 0.0001, "ok": true}, {"T": 50, "loops": 106, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 55, "loops": 24, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 56, "loops": 140, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 61, "loops": 88, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 72, "loops": 44, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 74, "loops": 98, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 75, "loops": 58, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 77, "loops": 68, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 78, "loops": 84, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 79, "loops": 82, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 81, "loops": 118, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 87, "loops": 46, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 94, "loops": 67, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 110, "loops": 50, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 144, "loops": 62, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 148, "loops": 22, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 156, "loops": 20, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 161, "loops": 42, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 222, "loops": 22, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 226, "loops": 22, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 228, "loops": 32, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 229, "loops": 40, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 267, "loops": 36, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 270, "loops": 24, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 275, "loops": 26, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 284, "loops": 29, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 346, "loops": 28, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 508, "loops": 22, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 553, "loops": 26, "silent_obs": 0.0, "model": 0.0, "ok": true}, {"T": 554, "loops": 35, "silent_obs": 0.0, "model": 0.0, "ok": true}]

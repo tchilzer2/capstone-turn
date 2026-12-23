@@ -1,0 +1,9757 @@
+{
+ "S1a": true,
+ "S1a_violations": 0,
+ "S1b": true,
+ "S1b_rows": [
+  {
+   "T": 4,
+   "loops": 25,
+   "silent_obs": 0.48,
+   "model": 0.4444,
+   "ok": true
+  },
+  {
+   "T": 5,
+   "loops": 62,
+   "silent_obs": 0.1613,
+   "model": 0.1317,
+   "ok": true
+  },
+  {
+   "T": 7,
+   "loops": 698,
+   "silent_obs": 0.0745,
+   "model": 0.0585,
+   "ok": true
+  },
+  {
+   "T": 8,
+   "loops": 26,
+   "silent_obs": 0.2308,
+   "model": 0.1975,
+   "ok": true
+  },
+  {
+   "T": 10,
+   "loops": 909,
+   "silent_obs": 0.1749,
+   "model": 0.1317,
+   "ok": true
+  },
+  {
+   "T": 12,
+   "loops": 825,
+   "silent_obs": 0.1382,
+   "model": 0.0878,
+   "ok": true
+  },
+  {
+   "T": 20,
+   "loops": 177,
+   "silent_obs": 0.0339,
+   "model": 0.0173,
+   "ok": true
+  },
+  {
+   "T": 21,
+   "loops": 94,
+   "silent_obs": 0.0,
+   "model": 0.0002,
+   "ok": true
+  },
+  {
+   "T": 22,
+   "loops": 586,
+   "silent_obs": 0.0137,
+   "model": 0.0116,
+   "ok": true
+  },
+  {
+   "T": 26,
+   "loops": 33,
+   "silent_obs": 0.0303,
+   "model": 0.0051,
+   "ok": true
+  },
+  {
+   "T": 27,
+   "loops": 28,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 29,
+   "loops": 110,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 30,
+   "loops": 87,
+   "silent_obs": 0.0,
+   "model": 0.0023,
+   "ok": true
+  },
+  {
+   "T": 31,
+   "loops": 90,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 32,
+   "loops": 89,
+   "silent_obs": 0.0112,
+   "model": 0.0015,
+   "ok": true
+  },
+  {
+   "T": 34,
+   "loops": 121,
+   "silent_obs": 0.0,
+   "model": 0.001,
+   "ok": true
+  },
+  {
+   "T": 41,
+   "loops": 32,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 42,
+   "loops": 67,
+   "silent_obs": 0.0,
+   "model": 0.0002,
+   "ok": true
+  },
+  {
+   "T": 46,
+   "loops": 59,
+   "silent_obs": 0.0,
+   "model": 0.0001,
+   "ok": true
+  },
+  {
+   "T": 50,
+   "loops": 106,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 55,
+   "loops": 24,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 56,
+   "loops": 140,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 61,
+   "loops": 88,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 72,
+   "loops": 44,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 74,
+   "loops": 98,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 75,
+   "loops": 58,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 77,
+   "loops": 68,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 78,
+   "loops": 84,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 79,
+   "loops": 82,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 81,
+   "loops": 118,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 87,
+   "loops": 46,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 94,
+   "loops": 67,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 110,
+   "loops": 50,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 144,
+   "loops": 62,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 148,
+   "loops": 22,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 156,
+   "loops": 20,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 161,
+   "loops": 42,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 222,
+   "loops": 22,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 226,
+   "loops": 22,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 228,
+   "loops": 32,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 229,
+   "loops": 40,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 267,
+   "loops": 36,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 270,
+   "loops": 24,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 275,
+   "loops": 26,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 284,
+   "loops": 29,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 346,
+   "loops": 28,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 508,
+   "loops": 22,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 553,
+   "loops": 26,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  },
+  {
+   "T": 554,
+   "loops": 35,
+   "silent_obs": 0.0,
+   "model": 0.0,
+   "ok": true
+  }
+ ],
+ "S1c": true,
+ "main_loop_silent_primes": [
+  13,
+  73,
+  271,
+  9091,
+  9901
+ ],
+ "family_map_under_200": {
+  "7": {
+   "T": 6,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "11": {
+   "T": 2,
+   "loops": 5,
+   "silent": 3,
+   "full": 2,
+   "partial": 0,
+   "main_loop": "full"
+  },
+  "13": {
+   "T": 6,
+   "loops": 2,
+   "silent": 1,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "silent"
+  },
+  "17": {
+   "T": 16,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "19": {
+   "T": 18,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "23": {
+   "T": 22,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "29": {
+   "T": 28,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "31": {
+   "T": 15,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "37": {
+   "T": 3,
+   "loops": 12,
+   "silent": 4,
+   "full": 0,
+   "partial": 8,
+   "main_loop": "partial"
+  },
+  "41": {
+   "T": 5,
+   "loops": 8,
+   "silent": 2,
+   "full": 0,
+   "partial": 6,
+   "main_loop": "partial"
+  },
+  "43": {
+   "T": 21,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "47": {
+   "T": 46,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "53": {
+   "T": 13,
+   "loops": 4,
+   "silent": 0,
+   "full": 0,
+   "partial": 4,
+   "main_loop": "partial"
+  },
+  "59": {
+   "T": 58,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "61": {
+   "T": 60,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "67": {
+   "T": 33,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "71": {
+   "T": 35,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "73": {
+   "T": 8,
+   "loops": 9,
+   "silent": 2,
+   "full": 0,
+   "partial": 7,
+   "main_loop": "silent"
+  },
+  "79": {
+   "T": 13,
+   "loops": 6,
+   "silent": 0,
+   "full": 0,
+   "partial": 6,
+   "main_loop": "partial"
+  },
+  "83": {
+   "T": 41,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "89": {
+   "T": 44,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "97": {
+   "T": 96,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "101": {
+   "T": 4,
+   "loops": 25,
+   "silent": 12,
+   "full": 4,
+   "partial": 9,
+   "main_loop": "full"
+  },
+  "103": {
+   "T": 34,
+   "loops": 3,
+   "silent": 0,
+   "full": 0,
+   "partial": 3,
+   "main_loop": "partial"
+  },
+  "107": {
+   "T": 53,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "109": {
+   "T": 108,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "113": {
+   "T": 112,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "127": {
+   "T": 42,
+   "loops": 3,
+   "silent": 0,
+   "full": 0,
+   "partial": 3,
+   "main_loop": "partial"
+  },
+  "131": {
+   "T": 130,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "137": {
+   "T": 8,
+   "loops": 17,
+   "silent": 4,
+   "full": 0,
+   "partial": 13,
+   "main_loop": "partial"
+  },
+  "139": {
+   "T": 46,
+   "loops": 3,
+   "silent": 0,
+   "full": 0,
+   "partial": 3,
+   "main_loop": "partial"
+  },
+  "149": {
+   "T": 148,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "151": {
+   "T": 75,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "157": {
+   "T": 78,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "163": {
+   "T": 81,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "167": {
+   "T": 166,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "173": {
+   "T": 43,
+   "loops": 4,
+   "silent": 0,
+   "full": 0,
+   "partial": 4,
+   "main_loop": "partial"
+  },
+  "179": {
+   "T": 178,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "181": {
+   "T": 180,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "191": {
+   "T": 95,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "193": {
+   "T": 192,
+   "loops": 1,
+   "silent": 0,
+   "full": 0,
+   "partial": 1,
+   "main_loop": "partial"
+  },
+  "197": {
+   "T": 98,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  },
+  "199": {
+   "T": 99,
+   "loops": 2,
+   "silent": 0,
+   "full": 0,
+   "partial": 2,
+   "main_loop": "partial"
+  }
+ },
+ "S2a": true,
+ "S2b_frac": 0.6215525114155251,
+ "S2b": true,
+ "S2c_frac": 0.34773869346733666,
+ "S2c": true,
+ "S2_detail": {
+  "sh_pos": 5475,
+  "sh_trit_odd": 3403,
+  "a_viol": 0
+ },
+ "S3_nodes": 19144,
+ "S3_unique_circuits": 340,
+ "S3a": true,
+ "S3a_violations": 0,
+ "S3b_mean": 0.9323852941176471,
+ "S3b": true,
+ "S3c_means": {
+  "sigma_minus": 0.9219029411764706,
+  "sigma_plus": 0.9428676470588236,
+  "n_minus": 170,
+  "n_plus": 170
+ },
+ "S3c": true,
+ "S3d_frac": 0.011904761904761904,
+ "S3d": false,
+ "S3_by_n": {
+  "1": {
+   "circuits": 4,
+   "mean_correct": 0.9724999999999999
+  },
+  "2": {
+   "circuits": 16,
+   "mean_correct": 0.950125
+  },
+  "3": {
+   "circuits": 128,
+   "mean_correct": 0.9559296875000001
+  },
+  "4": {
+   "circuits": 192,
+   "mean_correct": 0.914375
+  }
+ },
+ "S3_rows": [
+  {
+   "n": 1,
+   "sigma": -1,
+   "correct": 0.976,
+   "tv_bits": [
+    0.024
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 0,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "sigma": -1,
+   "correct": 0.976,
+   "tv_bits": [
+    0.024
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 0,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "sigma": 1,
+   "correct": 0.969,
+   "tv_bits": [
+    0.031
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 0,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "sigma": 1,
+   "correct": 0.969,
+   "tv_bits": [
+    0.031
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 0,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.061
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.949,
+   "tv_bits": [
+    0.051,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.9505,
+   "tv_bits": [
+    0.0495,
+    0.0095
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.9505,
+   "tv_bits": [
+    0.0495,
+    0.0095
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.949,
+   "tv_bits": [
+    0.051,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.95,
+   "tv_bits": [
+    0.05,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.95,
+   "tv_bits": [
+    0.05,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     12
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     13
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.95,
+   "tv_bits": [
+    0.05,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     13
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": -1,
+   "correct": 0.95,
+   "tv_bits": [
+    0.05,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 6,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     101,
+     16
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.061
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     101,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     101,
+     13
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.962,
+   "tv_bits": [
+    0.038,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9555,
+   "tv_bits": [
+    0.0445,
+    0.0135,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.021,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9515,
+   "tv_bits": [
+    0.0485,
+    0.0185,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9605,
+   "tv_bits": [
+    0.0395,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.0135,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9545,
+   "tv_bits": [
+    0.0455,
+    0.02,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9545,
+   "tv_bits": [
+    0.0455,
+    0.02,
+    0.002
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     6
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9605,
+   "tv_bits": [
+    0.0395,
+    0.011,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.021,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.961,
+   "tv_bits": [
+    0.039,
+    0.0085,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9545,
+   "tv_bits": [
+    0.0455,
+    0.02,
+    0.004
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     9
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9545,
+   "tv_bits": [
+    0.0455,
+    0.02,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     9
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9635,
+   "tv_bits": [
+    0.0365,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.001
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.954,
+   "tv_bits": [
+    0.046,
+    0.0135,
+    0.0455
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.0035
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9515,
+   "tv_bits": [
+    0.0485,
+    0.0185,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     17
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.961,
+   "tv_bits": [
+    0.039,
+    0.0218,
+    0.0428
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     20
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     20
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     23
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.0005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     23
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9665,
+   "tv_bits": [
+    0.0335,
+    0.0055,
+    0.0335
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.021,
+    0.013
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.021,
+    0.004
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0135,
+    0.031
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.021,
+    0.0125
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.021,
+    0.0035
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     29
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     29
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.0135,
+    0.044
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     36
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     36
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     37
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     37
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     41
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     41
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     44
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     44
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.0185,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     45
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.0185,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     45
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.0185,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     47
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.0185,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     47
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     50
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.0005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     50
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     53
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     53
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     54
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.027,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     54
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     61
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.02,
+    0.0035
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     61
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.001
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     62
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.955,
+   "tv_bits": [
+    0.045,
+    0.027,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     62
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     68
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.952,
+   "tv_bits": [
+    0.048,
+    0.013,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     68
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     71
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.953,
+   "tv_bits": [
+    0.047,
+    0.013,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     73,
+     71
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.962,
+   "tv_bits": [
+    0.038,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9555,
+   "tv_bits": [
+    0.0445,
+    0.0135,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9605,
+   "tv_bits": [
+    0.0395,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9545,
+   "tv_bits": [
+    0.0455,
+    0.0135,
+    0.0095
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.958,
+   "tv_bits": [
+    0.042,
+    0.0135,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9635,
+   "tv_bits": [
+    0.0365,
+    0.0075,
+    0.0125
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9635,
+   "tv_bits": [
+    0.0365,
+    0.0218,
+    0.0418
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.954,
+   "tv_bits": [
+    0.046,
+    0.0135,
+    0.0455
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.961,
+   "tv_bits": [
+    0.039,
+    0.0218,
+    0.0428
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0135,
+    0.0315
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0135,
+    0.031
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.956,
+   "tv_bits": [
+    0.044,
+    0.0135,
+    0.044
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0385,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     24
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0205,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 14,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     24
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0205,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 14,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     24
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0385,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     25
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.949,
+   "tv_bits": [
+    0.051,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     25
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0205,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 14,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     34
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9515,
+   "tv_bits": [
+    0.0485,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     66
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.9515,
+   "tv_bits": [
+    0.0485,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     66
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0205,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 14,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     103
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": -1,
+   "correct": 0.949,
+   "tv_bits": [
+    0.051,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 22,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     137,
+     112
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0385,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     137,
+     24
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0385,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 12,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     137,
+     25
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9365,
+   "tv_bits": [
+    0.0635,
+    0.0458,
+    0.005,
+    0.0402
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.008,
+    0.005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.008,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.931,
+   "tv_bits": [
+    0.069,
+    0.0733,
+    0.014,
+    0.0372
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.916,
+   "tv_bits": [
+    0.084,
+    0.011,
+    0.0195,
+    0.0055
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.917,
+   "tv_bits": [
+    0.083,
+    0.0065,
+    0.013,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0313,
+    0.0005,
+    0.0252
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.0075,
+    0.001
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.008,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9355,
+   "tv_bits": [
+    0.0645,
+    0.0468,
+    0.004,
+    0.0402
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9175,
+   "tv_bits": [
+    0.0825,
+    0.0145,
+    0.017,
+    0.01
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.919,
+   "tv_bits": [
+    0.081,
+    0.0095,
+    0.013,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0313,
+    0.0005,
+    0.0242
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0085,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0288,
+    0.0005,
+    0.0217
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.001,
+    0.009,
+    0.0005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.001,
+    0.01,
+    0.005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9475,
+   "tv_bits": [
+    0.0525,
+    0.0288,
+    0.0005,
+    0.0227
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.008,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.0075,
+    0.004
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9315,
+   "tv_bits": [
+    0.0685,
+    0.0703,
+    0.014,
+    0.0367
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0095
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.0075,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.0085,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0005,
+    0.0105,
+    0.001
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0005,
+    0.009,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.914,
+   "tv_bits": [
+    0.086,
+    0.015,
+    0.019,
+    0.0055
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9165,
+   "tv_bits": [
+    0.0835,
+    0.013,
+    0.0085,
+    0.01
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.008,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.007,
+    0.005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9145,
+   "tv_bits": [
+    0.0855,
+    0.0125,
+    0.019,
+    0.0055
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     15
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9155,
+   "tv_bits": [
+    0.0845,
+    0.0055,
+    0.0125,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     15
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.007
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0678,
+    0.0135,
+    0.0377
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.932,
+   "tv_bits": [
+    0.068,
+    0.0733,
+    0.014,
+    0.0372
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.933,
+   "tv_bits": [
+    0.067,
+    0.0338,
+    0.006,
+    0.0492
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.933,
+   "tv_bits": [
+    0.067,
+    0.0693,
+    0.014,
+    0.0377
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.934,
+   "tv_bits": [
+    0.066,
+    0.0338,
+    0.0065,
+    0.0492
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.933,
+   "tv_bits": [
+    0.067,
+    0.0338,
+    0.0105,
+    0.0507
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.934,
+   "tv_bits": [
+    0.066,
+    0.0328,
+    0.0055,
+    0.0492
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.932,
+   "tv_bits": [
+    0.068,
+    0.0703,
+    0.0135,
+    0.0372
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     11,
+     4
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.057
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     101,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "sigma": 1,
+   "correct": 0.9535,
+   "tv_bits": [
+    0.0465,
+    0.057
+   ],
+   "lsb_best": true,
+   "two_qubit_gates": 5,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     101,
+     34
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.963,
+   "tv_bits": [
+    0.037,
+    0.0388,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.962,
+   "tv_bits": [
+    0.038,
+    0.0388,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.963,
+   "tv_bits": [
+    0.037,
+    0.0388,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0135,
+    0.03
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0388,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9585,
+   "tv_bits": [
+    0.0415,
+    0.0135,
+    0.029
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0388,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0388,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9635,
+   "tv_bits": [
+    0.0365,
+    0.0388,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0388,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9555,
+   "tv_bits": [
+    0.0445,
+    0.0135,
+    0.015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.954,
+   "tv_bits": [
+    0.046,
+    0.0135,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9595,
+   "tv_bits": [
+    0.0405,
+    0.0455,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.96,
+   "tv_bits": [
+    0.04,
+    0.0455,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.96,
+   "tv_bits": [
+    0.04,
+    0.0455,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9595,
+   "tv_bits": [
+    0.0405,
+    0.0455,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0388,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9615,
+   "tv_bits": [
+    0.0385,
+    0.0388,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9635,
+   "tv_bits": [
+    0.0365,
+    0.0388,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0388,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.968,
+   "tv_bits": [
+    0.032,
+    0.014,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     26
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.954,
+   "tv_bits": [
+    0.046,
+    0.0135,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     73,
+     28
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.963,
+   "tv_bits": [
+    0.037,
+    0.0388,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.962,
+   "tv_bits": [
+    0.038,
+    0.0388,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.963,
+   "tv_bits": [
+    0.037,
+    0.0388,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0135,
+    0.03
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9625,
+   "tv_bits": [
+    0.0375,
+    0.0388,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9585,
+   "tv_bits": [
+    0.0415,
+    0.0135,
+    0.029
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     73,
+     32
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0253,
+    0.009,
+    0.0322
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0268,
+    0.01,
+    0.0337
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.946,
+   "tv_bits": [
+    0.054,
+    0.0298,
+    0.0,
+    0.0212
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.946,
+   "tv_bits": [
+    0.054,
+    0.0298,
+    0.0,
+    0.0232
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     101,
+     1
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.942,
+   "tv_bits": [
+    0.058,
+    0.0648,
+    0.018,
+    0.0222
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9415,
+   "tv_bits": [
+    0.0585,
+    0.0633,
+    0.017,
+    0.0217
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.94,
+   "tv_bits": [
+    0.06,
+    0.0643,
+    0.0175,
+    0.0222
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.941,
+   "tv_bits": [
+    0.059,
+    0.0628,
+    0.018,
+    0.0222
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     4
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.918,
+   "tv_bits": [
+    0.082,
+    0.012,
+    0.0095,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 39,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0095,
+    0.0095,
+    0.015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9275,
+   "tv_bits": [
+    0.0725,
+    0.0175,
+    0.0115,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.009,
+    0.009,
+    0.01
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.009,
+    0.009,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0525,
+    0.0125,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.896,
+   "tv_bits": [
+    0.104,
+    0.0015,
+    0.008,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.935,
+   "tv_bits": [
+    0.065,
+    0.0145,
+    0.0135,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0095,
+    0.0095,
+    0.0055
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.003,
+    0.01,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9225,
+   "tv_bits": [
+    0.0775,
+    0.0435,
+    0.0055,
+    0.002
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.003,
+    0.01,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.003,
+    0.01,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.897,
+   "tv_bits": [
+    0.103,
+    0.0035,
+    0.008,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.898,
+   "tv_bits": [
+    0.102,
+    0.0035,
+    0.008,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9205,
+   "tv_bits": [
+    0.0795,
+    0.013,
+    0.001,
+    0.0005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.009,
+    0.009,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.009,
+    0.009,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.003,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0095,
+    0.0095,
+    0.0185
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.896,
+   "tv_bits": [
+    0.104,
+    0.002,
+    0.008,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0095,
+    0.0095,
+    0.0035
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     12
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.8985,
+   "tv_bits": [
+    0.1015,
+    0.0835,
+    0.003,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 27,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0,
+    0.0075,
+    0.012
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9215,
+   "tv_bits": [
+    0.0785,
+    0.0435,
+    0.0105,
+    0.004
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8985,
+   "tv_bits": [
+    0.1015,
+    0.004,
+    0.011,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8975,
+   "tv_bits": [
+    0.1025,
+    0.0035,
+    0.011,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.926,
+   "tv_bits": [
+    0.074,
+    0.0185,
+    0.0135,
+    0.018
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.008,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.0095,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8965,
+   "tv_bits": [
+    0.1035,
+    0.002,
+    0.011,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.921,
+   "tv_bits": [
+    0.079,
+    0.0125,
+    0.003,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.0095,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.0095,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9075,
+   "tv_bits": [
+    0.0925,
+    0.0075,
+    0.011,
+    0.015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 27,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.0105,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.932,
+   "tv_bits": [
+    0.068,
+    0.015,
+    0.0145,
+    0.0105
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 27,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.01,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0,
+    0.009,
+    0.0075
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0,
+    0.0075,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.007,
+    0.006
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0115,
+    0.0085,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.898,
+   "tv_bits": [
+    0.102,
+    0.001,
+    0.011,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 38,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0,
+    0.009,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     101,
+     13
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.922,
+   "tv_bits": [
+    0.078,
+    0.0435,
+    0.0105,
+    0.0035
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.8985,
+   "tv_bits": [
+    0.1015,
+    0.0835,
+    0.003,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 27,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.944,
+   "tv_bits": [
+    0.056,
+    0.0085,
+    0.011,
+    0.0175
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 31,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.916,
+   "tv_bits": [
+    0.084,
+    0.015,
+    0.0145,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 31,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9275,
+   "tv_bits": [
+    0.0725,
+    0.019,
+    0.0125,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.019,
+    0.013,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     16
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.918,
+   "tv_bits": [
+    0.082,
+    0.012,
+    0.0095,
+    0.0125
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 39,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.926,
+   "tv_bits": [
+    0.074,
+    0.019,
+    0.0145,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0525,
+    0.0125,
+    0.0015
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9305,
+   "tv_bits": [
+    0.0695,
+    0.0095,
+    0.016,
+    0.019
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9225,
+   "tv_bits": [
+    0.0775,
+    0.0435,
+    0.0055,
+    0.004
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 28,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9205,
+   "tv_bits": [
+    0.0795,
+    0.013,
+    0.001,
+    0.003
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     23
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.933,
+   "tv_bits": [
+    0.067,
+    0.0413,
+    0.0015,
+    0.0237
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.942,
+   "tv_bits": [
+    0.058,
+    0.0648,
+    0.0175,
+    0.0222
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0433,
+    0.0025,
+    0.0237
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9405,
+   "tv_bits": [
+    0.0595,
+    0.0623,
+    0.018,
+    0.0222
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 33,
+   "example": [
+    [
+     101,
+     31
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.946,
+   "tv_bits": [
+    0.054,
+    0.0303,
+    0.0,
+    0.0232
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.946,
+   "tv_bits": [
+    0.054,
+    0.0303,
+    0.0,
+    0.0247
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 29,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0258,
+    0.007,
+    0.0322
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9275,
+   "tv_bits": [
+    0.0725,
+    0.0268,
+    0.0045,
+    0.0322
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     101,
+     34
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0218,
+    0.0473
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     73,
+     71
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.958,
+   "tv_bits": [
+    0.042,
+    0.0218,
+    0.0473
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     73,
+     68
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.958,
+   "tv_bits": [
+    0.042,
+    0.0218,
+    0.0483
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     73,
+     62
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.959,
+   "tv_bits": [
+    0.041,
+    0.0218,
+    0.0488
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     73,
+     54
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.958,
+   "tv_bits": [
+    0.042,
+    0.0218,
+    0.0473
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     137,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.958,
+   "tv_bits": [
+    0.042,
+    0.0218,
+    0.0483
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     137,
+     37
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.9575,
+   "tv_bits": [
+    0.0425,
+    0.0218,
+    0.0473
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     137,
+     49
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "sigma": 1,
+   "correct": 0.959,
+   "tv_bits": [
+    0.041,
+    0.0218,
+    0.0488
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 13,
+   "example": [
+    [
+     73,
+     36
+    ],
+    [
+     137,
+     32
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.0468,
+    0.0055,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.922,
+   "tv_bits": [
+    0.078,
+    0.0025,
+    0.0005,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.082,
+    0.0145,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.0468,
+    0.0065,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0245
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0528,
+    0.006,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.008,
+    0.026
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0523,
+    0.008,
+    0.008
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0005,
+    0.011,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0005,
+    0.0095,
+    0.025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.008,
+    0.0325
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0245
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.918,
+   "tv_bits": [
+    0.082,
+    0.0055,
+    0.0015,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     2
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0825,
+    0.019,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     3
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0825,
+    0.0165,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     4
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0468,
+    0.0085,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9255,
+   "tv_bits": [
+    0.0745,
+    0.0015,
+    0.0275,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0488,
+    0.005,
+    0.018
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0295
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0473,
+    0.007,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0045
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0478,
+    0.0045,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.008,
+    0.027
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.008,
+    0.0335
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.0235
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9315,
+   "tv_bits": [
+    0.0685,
+    0.0,
+    0.027,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     5
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.082,
+    0.017,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     6
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.086,
+    0.0175,
+    0.0115
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     7
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0825,
+    0.0185,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     8
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0825,
+    0.0165,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     9
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0825,
+    0.0155,
+    0.016
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.931,
+   "tv_bits": [
+    0.069,
+    0.0493,
+    0.007,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0513,
+    0.005,
+    0.01
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9325,
+   "tv_bits": [
+    0.0675,
+    0.0498,
+    0.006,
+    0.011
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.93,
+   "tv_bits": [
+    0.07,
+    0.0498,
+    0.0085,
+    0.013
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9265,
+   "tv_bits": [
+    0.0735,
+    0.005,
+    0.028,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.931,
+   "tv_bits": [
+    0.069,
+    0.0025,
+    0.026,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.008,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     11
+    ],
+    [
+     17,
+     15
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0488,
+    0.0085,
+    0.0145
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0095,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0478,
+    0.0065,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.0075,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.0075,
+    0.0085
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.0075,
+    0.003
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     12
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0448,
+    0.008,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.008,
+    0.0255
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0448,
+    0.007,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.913,
+   "tv_bits": [
+    0.087,
+    0.001,
+    0.0005,
+    0.0065
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.9125,
+   "tv_bits": [
+    0.0875,
+    0.0015,
+    0.0005,
+    0.0055
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 42,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.002,
+    0.009,
+    0.0265
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     19
+    ],
+    [
+     17,
+     15
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0468,
+    0.0045,
+    0.018
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     20
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.0463,
+    0.0045,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     20
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.0473,
+    0.0035,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0463,
+    0.0045,
+    0.0185
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0453,
+    0.0085,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.0185,
+    0.0075,
+    0.009
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0473,
+    0.005,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.0005,
+    0.01,
+    0.0025
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.894,
+   "tv_bits": [
+    0.106,
+    0.001,
+    0.009,
+    0.0
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": -1,
+   "correct": 0.8935,
+   "tv_bits": [
+    0.1065,
+    0.019,
+    0.0075,
+    0.005
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 47,
+   "example": [
+    [
+     73,
+     23
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9305,
+   "tv_bits": [
+    0.0695,
+    0.0488,
+    0.011,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     26
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.93,
+   "tv_bits": [
+    0.07,
+    0.0498,
+    0.01,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     26
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.931,
+   "tv_bits": [
+    0.069,
+    0.0483,
+    0.009,
+    0.0135
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     28
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9285,
+   "tv_bits": [
+    0.0715,
+    0.0473,
+    0.008,
+    0.0155
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     28
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9275,
+   "tv_bits": [
+    0.0725,
+    0.0473,
+    0.003,
+    0.0195
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     29
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0488,
+    0.0065,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     29
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0468,
+    0.01,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     32
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.929,
+   "tv_bits": [
+    0.071,
+    0.0483,
+    0.0085,
+    0.02
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     32
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.9295,
+   "tv_bits": [
+    0.0705,
+    0.0473,
+    0.0085,
+    0.014
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     36
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "sigma": 1,
+   "correct": 0.928,
+   "tv_bits": [
+    0.072,
+    0.0483,
+    0.0055,
+    0.017
+   ],
+   "lsb_best": false,
+   "two_qubit_gates": 43,
+   "example": [
+    [
+     73,
+     36
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  }
+ ]
+}
