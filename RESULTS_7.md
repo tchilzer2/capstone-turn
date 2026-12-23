@@ -35,7 +35,7 @@ Round 6 found 574 locks at the 9 in nodes that are not two-state at the 6. All 5
 The locks with **three** words on one line, which counting can't force, come from the family multipliers:
 - the mirror (×−1);
 - ×5 and ×(−5);
-- a few prime-specific ratios, where the loop only visits sectors whose relations agree: ×28 for 107, ×25 for 89 and ×11 for 103 (explore/sector_law_r7primes.json).
+- a few prime-specific ratios, where the loop's own remainders line the sector relations up: ×28 for 107, ×25 for 89 and ×11 for 103 (explore/sector_law_r7primes.json).
 
 Across the primes of rounds 1, 6 and 7, every 9-lock between two **different** primes had exactly two words.
 

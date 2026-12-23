@@ -16,12 +16,12 @@ Universe: every two-plane node on the fresh primes 127, 131, 139, 149, 151, 157,
 
 ## What the failure found
 
-**The loop decides the extra locks.** For 157 (two loops of 78), the pairs with ratio ×29, ×70, ×(−29) or ×(−70) are locked for **all 78 starts in the loop of 1/157 and for none in the other loop**. The Family Multiplier Law still holds there (M1, 0 exceptions). Each sector carries its fixed relation, and the loop of 1/157 simply never visits a sector that would break the lock. The same thing explains the rich locks of ×28 for 107, ×25 for 89 and ×11 for 103 in round 7.
+**The loop decides the extra locks.** For 157 (two loops of 78), the pairs with ratio ×29, ×70, ×(−29) or ×(−70) are locked for **all 78 starts in the loop of 1/157 and for none in the other loop**. The Family Multiplier Law still holds there (M1, 0 exceptions). Each sector carries its fixed relation. At the 6, class + class′ ≡ k (mod 2), so the lock means every shared tick falls in sectors of one parity, and the loop of 1/157 never visits the others. The same law explains the rich 9-locks of ×28 for 107, ×25 for 89 and ×11 for 103 in round 7. There, either the visited sectors agree, or the sector moves in step with the trit, so all words still fall on one line.
 
 So the locks have three causes:
-1. **Counting.** Two words always lie on one line. This is behind every 6-lock and most 9-locks.
+1. **Counting.** Two words always lie on one line, so any node with only two words is locked. Every 6-lock is such a node, and so are most 9-locks.
 2. **The universal family multipliers.** ×(−1), ×(±3) and ×(±5) tie every pair, at every start, for every prime, by one fixed relation (a lock wherever both sides vary). This is proved and held with 0 exceptions on fresh primes.
-3. **Loop-specific multipliers.** A loop that visits only sectors with agreeing relations locks the pair. Which loops do this is decided loop by loop. No closed rule for it has been found yet.
+3. **Loop-specific multipliers.** A loop whose own remainders line the sector relations up locks the pair. Which loops do this is decided loop by loop. No closed rule for it has been found yet.
 
 Locks between different primes appeared only in sparse nodes, always with two words (rounds 1, 6 and 7). Coprime periods never lock (a theorem, by the Chinese remainder theorem).
 
