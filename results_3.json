@@ -1,0 +1,170 @@
+{
+ "R1_checks": {
+  "t1_viol": 0,
+  "t1_steps": 5735160,
+  "hits": 1912130,
+  "hit_hit": 764862,
+  "t3_viol": 0,
+  "t3_pairs": 764862,
+  "end_still": 254950,
+  "end_still_hold": 127478
+ },
+ "R1": true,
+ "R4_rate": 0.4000052297699424,
+ "R4": true,
+ "R5_rate": 0.5000117670131399,
+ "R5": false,
+ "unseen_primes": [
+  [
+   16763,
+   29
+  ],
+  [
+   21401,
+   25
+  ],
+  [
+   21649,
+   11
+  ],
+  [
+   25601,
+   25
+  ],
+  [
+   27961,
+   20
+  ],
+  [
+   43037,
+   29
+  ],
+  [
+   52579,
+   18
+  ],
+  [
+   62003,
+   29
+  ],
+  [
+   333667,
+   9
+  ],
+  [
+   513239,
+   11
+  ],
+  [
+   909091,
+   14
+  ],
+  [
+   2071723,
+   17
+  ],
+  [
+   2906161,
+   15
+  ],
+  [
+   5882353,
+   16
+  ]
+ ],
+ "R2_rows": [
+  {
+   "T": 9,
+   "loops": 37074,
+   "silent_obs": 0.0506,
+   "walk_model": 0.0404,
+   "indep_model": 0.026,
+   "within_0.03": true
+  },
+  {
+   "T": 11,
+   "loops": 48626,
+   "silent_obs": 0.0198,
+   "walk_model": 0.0198,
+   "indep_model": 0.0116,
+   "within_0.03": true
+  },
+  {
+   "T": 14,
+   "loops": 64935,
+   "silent_obs": 0.0831,
+   "walk_model": 0.0824,
+   "indep_model": 0.0585,
+   "within_0.03": true
+  },
+  {
+   "T": 15,
+   "loops": 193744,
+   "silent_obs": 0.0084,
+   "walk_model": 0.0047,
+   "indep_model": 0.0023,
+   "within_0.03": true
+  },
+  {
+   "T": 16,
+   "loops": 367647,
+   "silent_obs": 0.0576,
+   "walk_model": 0.0576,
+   "indep_model": 0.039,
+   "within_0.03": true
+  },
+  {
+   "T": 17,
+   "loops": 121866,
+   "silent_obs": 0.0025,
+   "walk_model": 0.0023,
+   "indep_model": 0.001,
+   "within_0.03": true
+  },
+  {
+   "T": 18,
+   "loops": 2921,
+   "silent_obs": 0.0507,
+   "walk_model": 0.0404,
+   "indep_model": 0.026,
+   "within_0.03": true
+  },
+  {
+   "T": 20,
+   "loops": 1398,
+   "silent_obs": 0.0265,
+   "walk_model": 0.0282,
+   "indep_model": 0.0173,
+   "within_0.03": true
+  },
+  {
+   "T": 25,
+   "loops": 1880,
+   "silent_obs": 0.0,
+   "walk_model": 0.0001,
+   "indep_model": 0.0,
+   "within_0.03": true
+  },
+  {
+   "T": 29,
+   "loops": 4200,
+   "silent_obs": 0.0,
+   "walk_model": 0.0,
+   "indep_model": 0.0,
+   "within_0.03": true
+  }
+ ],
+ "R2a": true,
+ "R2b": true,
+ "R2_total_err": {
+  "walk": 0.027,
+  "indep": 0.1174
+ },
+ "R2": true,
+ "R3_hold_share": {
+  "silent": 0.576519679711289,
+  "partial": 0.39514252374550424,
+  "full": 1.0
+ },
+ "R3": true
+}

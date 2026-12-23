@@ -40,6 +40,11 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - **Loop map:** primes whose own 1/p never speaks are 13, 73, 271, 9091 and 9901, all factors of 10ⁿ ± 1 (the 1001 family pattern). Silent loops occur more often than chance predicts (open).
 - **On qubits:** the half-turn sign comes out as one certain bit after a quantum Fourier transform, and it was read correctly 93% of the time on a realistic simulation of an IBM device. A real-hardware run is pending the author's decision.
 
+**Round 3** (`PREDICTIONS_3.md` → `RESULTS_3.md`, 4 of 5 held)
+- **The 3-6-9 reading is the fraction's own running digit sum** (mod 9), proved and checked on 5.7 million steps. Every closed turn's digit sum is a multiple of 9.
+- **What each digit does:** 1, 4, 7 and 2, 5, 8 move the 3-level; within speaking runs, **3 and 6 turn the 9-level and 9 (and 0) hold it**.
+- **Silent loops explained:** 4 of the 10 digits hold, so the speaking state is sticky. A model with no fitted numbers predicts the silent share on unseen primes up to 10 million. Loops that always speak are written only in 0, 3, 6, 9.
+
 **Early work** (`docs/early-work/`): where these ideas sit in the March 2026 notebook and the 2026 corpus, and the proposal that *h* is a shadow.
 
 ## Files
@@ -48,10 +53,11 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 |---|---|
 | `PREDICTIONS.md`, `RESULTS.md`, `study.py`, `explore_after.py` | Round 1 |
 | `PREDICTIONS_2.md`, `RESULTS_2.md`, `study2.py` | Round 2 |
+| `PREDICTIONS_3.md`, `RESULTS_3.md`, `study3.py` | Round 3 |
 | `results*.json`, `explore_after.json`, `run2.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |
 
-Run: `python study.py` and `python study2.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
+Run: `python study.py`, `python study2.py`, `python study3.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
 
 ## License and credit
 
