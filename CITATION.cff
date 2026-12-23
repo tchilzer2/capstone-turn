@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Capstone Turn: what Planck's constant points to, inside the 1/7 families"
+date-released: 2026-12-23
+url: "https://github.com/tchilzer2/capstone-turn"
+repository-code: "https://github.com/tchilzer2/capstone-turn"
+type: software
+authors:
+  - family-names: "Chilzer"
+    given-names: "Thomas Michael"
+    name-suffix: "Jr."
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - 1/7
+  - cyclic numbers
+  - Planck constant
+  - half-turn
+  - Kramers pairing
+  - 3-6-9
