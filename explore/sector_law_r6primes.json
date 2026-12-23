@@ -1,0 +1,39 @@
+{
+ "stats": {
+  "x2 pairs": 912,
+  "x2 pairs that ever speak together": 0,
+  "9-locks": 2136,
+  "6-locks": 2246,
+  "6-locks with != 2 words (must be 0)": 0,
+  "long locks (>6 ticks) same prime, x-1": 140
+ },
+ "9-locks by (kind, trit words)": {
+  "('different primes', 2)": 624,
+  "('same prime, other ratio', 2)": 772,
+  "('same prime, x+5', 2)": 144,
+  "('same prime, x+5', 3)": 118,
+  "('same prime, x-1', 2)": 55,
+  "('same prime, x-1', 3)": 161,
+  "('same prime, x-5', 2)": 144,
+  "('same prime, x-5', 3)": 118
+ },
+ "single-sector pairs (n>=2)": {
+  "('same prime, x+3', '6 n/a', '9 n/a: trit fixed [0]')": 9,
+  "('same prime, x+3', '6 n/a', '9 n/a: trit fixed [1]')": 4,
+  "('same prime, x+3', '6 n/a', '9 n/a: trit fixed [2]')": 39,
+  "('same prime, x+3', '6-lock', '9 n/a: trit fixed [2]')": 278,
+  "('same prime, x+5', '6 n/a', 'opposite')": 66,
+  "('same prime, x+5', '6-lock', '9 n/a: trit fixed [2]')": 8,
+  "('same prime, x+5', '6-lock', 'opposite')": 196,
+  "('same prime, x-1', '6 n/a', 'opposite')": 26,
+  "('same prime, x-1', '6-lock', '9 n/a: trit fixed [2]')": 4,
+  "('same prime, x-1', '6-lock', 'opposite')": 190,
+  "('same prime, x-3', '6 n/a', '9 n/a: trit fixed [0]')": 7,
+  "('same prime, x-3', '6 n/a', '9 n/a: trit fixed [1]')": 6,
+  "('same prime, x-3', '6 n/a', '9 n/a: trit fixed [2]')": 39,
+  "('same prime, x-3', '6-lock', '9 n/a: trit fixed [2]')": 278,
+  "('same prime, x-5', '6 n/a', 'equal')": 66,
+  "('same prime, x-5', '6-lock', '9 n/a: trit fixed [2]')": 8,
+  "('same prime, x-5', '6-lock', 'equal')": 196
+ }
+}
