@@ -1,0 +1,19 @@
+{
+ "nodes": 46971,
+ "any_even": 35945,
+ "any_even_oddN": 0,
+ "all_odd": 11026,
+ "all_odd_oddN": 3165,
+ "all_odd_pos": 7561,
+ "e2_checked": 1026864,
+ "e2_viol": 0,
+ "loops_of_11_hits": {
+  "(1, 10)": 2,
+  "(2, 9)": 0,
+  "(3, 8)": 0,
+  "(4, 7)": 2,
+  "(5, 6)": 0
+ },
+ "family_11_speaks_nodes": 144,
+ "family_11_speaks_two_state": 96
+}
