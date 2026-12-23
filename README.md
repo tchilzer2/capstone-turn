@@ -45,6 +45,13 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - **What each digit does:** 1, 4, 7 and 2, 5, 8 move the 3-level; within speaking runs, **3 and 6 turn the 9-level and 9 (and 0) hold it**.
 - **Silent loops explained:** 4 of the 10 digits hold, so the speaking state is sticky. A model with no fitted numbers predicts the silent share on unseen primes up to 10 million. Loops that always speak are written only in 0, 3, 6, 9.
 
+**Round 4** (`PREDICTIONS_4.md` → `RESULTS_4.md`, 10 of 10 held; most items were proved theorems checked by code)
+- **The joined turn:** on a Hit, the 6 and the 9 form one 6-step clock (2 × 3), the same split as the 1/7 turn. All six positions are used equally, and the half-turn pairs them.
+- **Every digit's job:** the class bit is the parity of the digit just written; the 3 and the 9 follow the running digit sum. **Why 9:** it is the top of base 10's digit-sum ladder (b − 1).
+- **The lab's dial-average law** holds for the full 3-6-9 reading.
+- **The 9 has its own class-number law** (exploratory, exact on all tests): one L-function formula gives the balance at the 2-, 3- and 6-fold levels for even characters.
+- **Physics match (shape only):** the Standard Model's Z₆ joins the SU(2) half-turn to the SU(3) third-turn, so hypercharge comes in sixths. The Capstone's joined clock is the same join.
+
 **Early work** (`docs/early-work/`): where these ideas sit in the March 2026 notebook and the 2026 corpus, and the proposal that *h* is a shadow.
 
 ## Files
@@ -54,10 +61,11 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS.md`, `RESULTS.md`, `study.py`, `explore_after.py` | Round 1 |
 | `PREDICTIONS_2.md`, `RESULTS_2.md`, `study2.py` | Round 2 |
 | `PREDICTIONS_3.md`, `RESULTS_3.md`, `study3.py` | Round 3 |
+| `PREDICTIONS_4.md`, `RESULTS_4.md`, `study4.py`, `explore/` | Round 4 and its exploratory follow-ups |
 | `results*.json`, `explore_after.json`, `run2.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |
 
-Run: `python study.py`, `python study2.py`, `python study3.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
+Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
 
 ## License and credit
 

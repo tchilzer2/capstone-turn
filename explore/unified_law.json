@@ -1,0 +1,40 @@
+{
+ "order 2": {
+  "primes": 29,
+  "formula holds": 16,
+  "by parity [count, holds]": {
+   "chi odd": [
+    13,
+    0
+   ],
+   "chi even": [
+    16,
+    16
+   ]
+  }
+ },
+ "order 3": {
+  "primes": 13,
+  "formula holds": 13,
+  "by parity [count, holds]": {
+   "chi even": [
+    13,
+    13
+   ]
+  }
+ },
+ "order 6": {
+  "primes": 13,
+  "formula holds": 8,
+  "by parity [count, holds]": {
+   "chi odd": [
+    5,
+    0
+   ],
+   "chi even": [
+    8,
+    8
+   ]
+  }
+ }
+}
