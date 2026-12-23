@@ -1,0 +1,15 @@
+{
+ "nodes4": 30916,
+ "coprime4": 15548,
+ "coprime_indep_fail": 0,
+ "coprime_genuine": 0,
+ "genuine": 548,
+ "genuine2": 548,
+ "genuine3": 196,
+ "genuine2_bad_period": 96,
+ "genuine3_bad_period": 148,
+ "sh4": 4816,
+ "sh4_genuine": 452,
+ "genuine2_sh": 452,
+ "genuine2_rule_c": {}
+}
