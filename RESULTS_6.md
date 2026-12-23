@@ -1,5 +1,7 @@
 # Round 6: The Locks Are the Two-State Locks. Results
 
+> **Correction (2026-12-23, full re-check in round 7):** K1's equivalence follows directly from the definitions (two words that differ in both bits always have a constant sum; three or four words never do), so it is a restatement, not a new law. Its content is the identification of round 5's rules with the author's two-state nodes. The cause of the locks is the Family Multiplier Law (RESULTS_8.md, LAWS.md row 12). All 574 "own" 9-locks of K2 have exactly two trit words.
+
 Run 2026-12-23 on primes never used before in this study (53, 59, 61, 67, 71, 73, 79), after the predictions were committed and pushed (commit 865ae0e). Code: study6.py → results_6.json, run6.log. 90,744 two-plane nodes.
 
 ## Score: 4 of 5 pass

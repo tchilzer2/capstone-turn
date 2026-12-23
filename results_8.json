@@ -1,0 +1,104 @@
+{
+ "stats": {
+  "M1 pairs": 59856,
+  "M2 pairs": 1696,
+  "M3 pairs": 3732,
+  "M3 ticks": 38327,
+  "nodes": 356608,
+  "M5 long locks": 2396,
+  "M5 viol": 312
+ },
+ "census": {
+  "('6-lock', 'family x+3')": 848,
+  "('6-lock', 'family x+5')": 656,
+  "('6-lock', 'family x-1')": 424,
+  "('6-lock', 'family x-3')": 848,
+  "('6-lock', 'family x-5')": 656,
+  "('6-lock', 'same prime, other')": 7736,
+  "('9-lock', 'family x+5', '2 words')": 166,
+  "('9-lock', 'family x+5', '3 words')": 594,
+  "('9-lock', 'family x-1', '3 words')": 424,
+  "('9-lock', 'family x-5', '2 words')": 166,
+  "('9-lock', 'family x-5', '3 words')": 594,
+  "('9-lock', 'same prime, other', '2 words')": 2044,
+  "('9-lock', 'same prime, other', '3 words')": 1012
+ },
+ "examples": {
+  "M1": [],
+  "M2": [],
+  "M3": [],
+  "M4": [],
+  "M5": [
+   [
+    [
+     157,
+     1
+    ],
+    [
+     157,
+     29
+    ],
+    8,
+    "6",
+    ""
+   ],
+   [
+    [
+     157,
+     1
+    ],
+    [
+     157,
+     70
+    ],
+    8,
+    "6",
+    ""
+   ],
+   [
+    [
+     157,
+     1
+    ],
+    [
+     157,
+     87
+    ],
+    8,
+    "6",
+    ""
+   ],
+   [
+    [
+     157,
+     1
+    ],
+    [
+     157,
+     128
+    ],
+    8,
+    "6",
+    ""
+   ],
+   [
+    [
+     157,
+     2
+    ],
+    [
+     157,
+     9
+    ],
+    8,
+    "6",
+    ""
+   ]
+  ]
+ },
+ "M1": true,
+ "M2": true,
+ "M3": true,
+ "M4": true,
+ "M5": false
+}

@@ -39,7 +39,7 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 
 **Round 2** (`PREDICTIONS_2.md` → `RESULTS_2.md`, 9 of 10 held)
 - **The 3-6-9 roles (proved):** at the half-turn, the 3 (whether a tick speaks) never changes, the 6 (class bit) always flips, and the 9 (trit) has exactly one still point.
-- **Loop map:** primes whose own 1/p never speaks are 13, 73, 271, 9091 and 9901, all factors of 10ⁿ ± 1 (the 1001 family pattern). Silent loops occur more often than chance predicts (open).
+- **Loop map:** primes whose own 1/p never speaks are 13, 73, 271, 9091 and 9901, each a factor of a small 10ⁿ ± 1 (1001, 10001, 99999, 100001, 1000001), the pattern of 1001 = 7 × 11 × 13. Silent loops occur more often than chance predicts (explained in round 3).
 - **On qubits:** the half-turn sign comes out as one certain bit after a quantum Fourier transform, and it was read correctly 93% of the time on a realistic simulation of an IBM device. A real-hardware run is pending the author's decision.
 
 **Round 3** (`PREDICTIONS_3.md` → `RESULTS_3.md`, 4 of 5 held)
@@ -59,8 +59,17 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - The three selection-rule predictions failed (my definition counted one-plane constants). Genuine two-plane rules turned out to be rare (1.8%): they lock class bits together, and never occur when periods are coprime.
 
 **Round 6** (`PREDICTIONS_6.md` → `RESULTS_6.md`, 4 of 5 held, on primes not used before)
-- **The locks are the two-state locks:** a lock between two loops' flip bits is exactly the two-state node of the author's earlier work. The 9 splits 88.8% of them and has locks of its own where the 6 is free.
+- **The locks are the two-state nodes:** the rules round 5 found are exactly the two-state nodes of the author's earlier work. (The re-check in round 7 showed that "lock ⇔ two words" follows from the definitions, so this is an identification; the cause came in round 8.) The 9 splits 88.8% of them and has locks of its own where the 6 is free.
 - **Literature check (first pass):** results labeled classical, known or new in `LAWS.md`.
+
+**Round 7** (`PREDICTIONS_7.md` → `RESULTS_7.md`, 4 of 5 held, on primes not used before) and the full re-check
+- Every earlier round re-ran from a clean copy with **identical** results, and independent code re-checked the core laws on about 21 million steps with 0 exceptions. One correction: round 6's lock equivalence is definitional (see `LAWS.md`, Corrections).
+- **Mirror pairs** (starts r and p − r) are locked at the 6 and the 9 on every tick, and every 9-lock under the shared half-turn passes through the double still point.
+- The failed prediction showed that long locks also come from loops whose starts differ by ×3 or ×5.
+
+**Round 8** (`PREDICTIONS_8.md` → `RESULTS_8.md`, 4 of 5 held (one of them untested), on primes not used before)
+- **The Family Multiplier Law (proved, 0 exceptions):** two loops of one prime whose starts differ by ×c are tied by s′ = c·s − (c + k − 1)·p, sector by sector. ×(−1), ×(±3) and ×(±5) tie every start of every prime by one fixed relation, splitting the half-turn into its 6-part (×−5) and its 9-part (×5). ×2 pairs never speak together. The tick is the ×10 case, which gives back the hold digits.
+- **What causes the locks:** counting (two words always lie on a line), the universal family multipliers, and loop-specific multipliers (the failed prediction: for 157, ×29 and ×70 lock every start in the loop of 1/157 and none in the other loop).
 
 **All results, named and credited:** see [`LAWS.md`](LAWS.md).
 
@@ -76,11 +85,13 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS_4.md`, `RESULTS_4.md`, `study4.py`, `explore/` | Round 4 and its exploratory follow-ups |
 | `PREDICTIONS_5.md`, `RESULTS_5.md`, `study5.py` | Round 5 |
 | `PREDICTIONS_6.md`, `RESULTS_6.md`, `study6.py` | Round 6 |
+| `PREDICTIONS_7.md`, `RESULTS_7.md`, `study7.py` | Round 7 and the full re-check (`explore/independent_check.py`) |
+| `PREDICTIONS_8.md`, `RESULTS_8.md`, `study8.py` | Round 8 (`explore/sector_law.py` is its exploratory census) |
 | `LAWS.md` | The register of laws, with credit and new-vs-borrowed |
-| `results*.json`, `explore_after.json`, `run2.log` | Raw outputs |
+| `results*.json`, `explore_after.json`, `run*.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |
 
-Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py`, `python study6.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
+Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py`, `python study6.py`, `python study7.py`, `python study8.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
 
 ## License and credit
 
