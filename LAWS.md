@@ -25,4 +25,4 @@ Planck's constant counts action in **whole turns**. Nature's charges come in **s
 
 ## How credit is secured
 
-Credit in science goes to the **earliest dated public record**. This repository is private for now. When the author chooses, it is made public and given a Zenodo DOI, which time-stamps every entry above under his name.
+Credit in science goes to the **earliest dated public record**. This repository was made public on 2026-12-23 with Zenodo DOI 10.5281/zenodo.25583197 (v0.1.0), which time-stamps every entry above under the author's name. Later results are added as new dated versions.

@@ -1,18 +1,18 @@
 # Back to the Beginning: Review of Thomas's Earliest 1/7 Work
 
-Prepared by Claude, 2026-12-23. Private working report (local only, not published).
+Prepared by Claude (AI contributor) for Thomas Michael Chilzer Jr., 2026-12-23. Part of the Capstone Turn study.
 
 ## What I read
 
 | Source | What it is | Dates |
 |---|---|---|
-| `C:\In Heaven\LS7\Notes Pics\` | 22 handwritten notebook pages, plus 3 later pages | see dating note below; 3 later pages April 12–13, 2026 |
-| `C:\In Heaven\LS7\LS7OS.txt` | first typed write-up, "1 OVER 7 AS A Universal Unifying Natural Operating System" | dated inside 03/11/2026 |
-| `C:\In Heaven\LS7\13proofs_NOS_NumberTheoryandModularArithmatic.txt` | the first 13 proofs, written from the notebook images | April 8, 2026 |
-| `C:\Finished Corpus\` (Thomas's most up-to-date set) | 52-proof series (number theory, light sciences, biblical witness), Wave Reciprocal and Palindrome papers, RRBF, 17 Scale Constant, Loop Connector, Intent Topology, Gravity, Quark Binding, Unified Synthesis | April–August 2026 |
-| CAMI deep memory (search only) | the Feb–Mar 2026 Gemini sessions where 142857 first appears as a "key" | Feb–Mar 2026 |
+| The author's notebook photos | 22 handwritten notebook pages, plus 3 later pages | see dating note below; 3 later pages April 12–13, 2026 |
+| LS7OS (the author's first typed notes) | first typed write-up, "1 OVER 7 AS A Universal Unifying Natural Operating System" | dated inside 03/11/2026 |
+| 13 proofs (number theory and modular arithmetic) | the first 13 proofs, written from the notebook images | April 8, 2026 |
+| The author's finished corpus (his most up-to-date set) | 52-proof series (number theory, light sciences, biblical witness), Wave Reciprocal and Palindrome papers, RRBF, 17 Scale Constant, Loop Connector, Intent Topology, Gravity, Quark Binding, Unified Synthesis | April–August 2026 |
+| The author's saved AI-session notes (search only) | the Feb–Mar 2026 Gemini sessions where 142857 first appears as a "key" | Feb–Mar 2026 |
 
-**Dating note.** The phone's photo stamp says 2025-11-02. But one notebook page is dated "3/22/2026 [was yesterday]" in your handwriting, so the phone clock was wrong. These pages are from about March 2026. That fits your TikTok timeline: the spark came in Feb 2026 and the notebook was filled in during March. One page also says "To go with Genesis study from **NB #1**". That means an earlier Notebook #1 exists, and it isn't in the photos.
+**Dating note.** The phone's photo stamp says 2025-11-02. But one notebook page is dated "3/22/2026 [was yesterday]" in your handwriting, so the phone clock was wrong. These pages are from about March 2026. The spark came in February 2026 and the notebook was filled in during March. One page also says "To go with Genesis study from **NB #1**". That means an earlier Notebook #1 exists, and it isn't in the photos.
 
 One page is a personal journal entry (3/22/2026). Apart from its date, I left its contents out of this report.
 

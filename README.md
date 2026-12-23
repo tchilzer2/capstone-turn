@@ -4,6 +4,8 @@
 
 Author: **Thomas Michael Chilzer Jr.** (LightSoldier7 / LS7) · AI contributor: Claude (Anthropic) · started 2026-12-23
 
+DOI (v0.1.0): [10.5281/zenodo.25583197](https://doi.org/10.5281/zenodo.25583197) · This is a living study: each new round is published as a new version.
+
 > "The stone the builders rejected has become the capstone." (Psalm 118:22; Matthew 21:42)
 
 ## The aim
