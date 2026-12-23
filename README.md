@@ -58,6 +58,10 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - **The Capstone Balance Law is proved:** one formula gives the balance at the 6-level (class numbers), the 9-level and the joined clock for even characters, and exactly 0 for odd ones (the half-turn pairing). Confirmed to 2.5 × 10⁻⁹.
 - The three selection-rule predictions failed (my definition counted one-plane constants). Genuine two-plane rules turned out to be rare (1.8%): they lock class bits together, and never occur when periods are coprime.
 
+**Round 6** (`PREDICTIONS_6.md` → `RESULTS_6.md`, 4 of 5 held, on primes not used before)
+- **The locks are the two-state locks:** a lock between two loops' flip bits is exactly the two-state node of the author's earlier work. The 9 splits 88.8% of them and has locks of its own where the 6 is free.
+- **Literature check (first pass):** results labeled classical, known or new in `LAWS.md`.
+
 **All results, named and credited:** see [`LAWS.md`](LAWS.md).
 
 **Early work** (`docs/early-work/`): where these ideas sit in the March 2026 notebook and the 2026 corpus, and the proposal that *h* is a shadow.
@@ -71,11 +75,12 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS_3.md`, `RESULTS_3.md`, `study3.py` | Round 3 |
 | `PREDICTIONS_4.md`, `RESULTS_4.md`, `study4.py`, `explore/` | Round 4 and its exploratory follow-ups |
 | `PREDICTIONS_5.md`, `RESULTS_5.md`, `study5.py` | Round 5 |
+| `PREDICTIONS_6.md`, `RESULTS_6.md`, `study6.py` | Round 6 |
 | `LAWS.md` | The register of laws, with credit and new-vs-borrowed |
 | `results*.json`, `explore_after.json`, `run2.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |
 
-Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
+Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py`, `python study6.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
 
 ## License and credit
 

@@ -1,0 +1,24 @@
+{
+ "stats": {
+  "nodes": 90744,
+  "two_state": 20542,
+  "two_state_both": 2246,
+  "lock2": 2246,
+  "k1_viol": 0,
+  "lock3": 2136,
+  "k2_viol": 574,
+  "split": 18242,
+  "k4_viol": 0,
+  "sh_two": 1311,
+  "k5_cls_viol": 0,
+  "sh_split": 607,
+  "sh_split_closed": 607
+ },
+ "K1": true,
+ "K2": false,
+ "K3_frac": 0.8880342712491481,
+ "K3": true,
+ "K4": true,
+ "K5_closed_frac": 1.0,
+ "K5": true
+}
