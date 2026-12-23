@@ -1,0 +1,25 @@
+{
+ "I1_I2": {
+  "digit_law": 0,
+  "class_parity": 0,
+  "hold": 0,
+  "checked": 20993690
+ },
+ "I4": {
+  "hit": 0,
+  "cls": 0,
+  "j": 0,
+  "K": 0,
+  "jneg": 0,
+  "checked": 92348
+ },
+ "I3_I5_I6": {
+  "nodes": 15779,
+  "pair_viol": 0,
+  "mask_viol": 0,
+  "lock9": 100,
+  "lock9_equiv_viol": 0,
+  "sh_lock9": 75,
+  "sh_line_viol": 0
+ }
+}
