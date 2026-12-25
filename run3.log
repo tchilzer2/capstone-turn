@@ -1,0 +1,112 @@
+A/B done {"A1": true, "A2": true, "A3": true, "A4": true, "B1a": false, "B1b": false, "B1c": true, "B2": true, "B2_share": 0.3327156914307805, "B3": true, "B3_frac": 0.9968664316490403, "B4": true, "B4_frac": 0.9901960784313726}
+circuits: 404 {'swap': 404, 'still': 38}
+  circuit 0
+  circuit 200
+  circuit 400
+{
+ "A1": true,
+ "A1_detail": {
+  "ticks": 4202729,
+  "s_viol": 0,
+  "hit_viol": 0,
+  "still_viol": 0,
+  "u_viol": 0
+ },
+ "A2": true,
+ "A2_detail": {
+  "hits": 235460,
+  "viol": 0
+ },
+ "A3": true,
+ "A4": true,
+ "A4_detail": {
+  "7": true,
+  "11_1": true,
+  "11_4": true,
+  "13_2": true,
+  "137": true,
+  "101": true
+ },
+ "B1a": false,
+ "B1b": false,
+ "B1c": true,
+ "B2_share": 0.3327156914307805,
+ "B2": true,
+ "B2_counts": {
+  "hits": 1112295,
+  "still": 370078
+ },
+ "B3_frac": 0.9968664316490403,
+ "B3": true,
+ "B4_frac": 0.9901960784313726,
+ "B4": true,
+ "B4_detail": {
+  "loops": 102,
+  "mixed": 101
+ },
+ "C_nodes": 19376,
+ "C_unique_circuits": 404,
+ "C_kinds": {
+  "swap": 404,
+  "still": 38
+ },
+ "C1": true,
+ "C1_violations": 0,
+ "C2_mean": 0.9292462871287129,
+ "C2": true,
+ "C3_mean": 0.9427499999999999,
+ "C3": true,
+ "C_by_n": {
+  "1": {
+   "swap": [
+    4,
+    0.9724999999999999
+   ],
+   "still": [
+    1,
+    0.969
+   ]
+  },
+  "2": {
+   "swap": [
+    16,
+    0.9501250000000001
+   ],
+   "still": [
+    3,
+    0.9495
+   ]
+  },
+  "3": {
+   "swap": [
+    128,
+    0.9559296874999998
+   ],
+   "still": [
+    14,
+    0.9591785714285714
+   ]
+  },
+  "4": {
+   "swap": [
+    256,
+    0.913923828125
+   ],
+   "still": [
+    20,
+    0.9289249999999999
+   ]
+  }
+ },
+ "C_swap_by_sigma": {
+  "minus": [
+   202,
+   0.9174405940594058
+  ],
+  "plus": [
+   202,
+   0.9410519801980198
+  ]
+ }
+}
+still-lock primes: [(11, 2, 2, True), (101, 4, 4, True), (137, 8, 6, False), (3541, 20, 2, False)]
