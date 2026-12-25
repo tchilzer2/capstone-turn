@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "The Capstone Turn: what Planck's constant points to, inside the 1/7 families"
-version: "0.3.0"
-date-released: 2026-12-23
+version: "0.4.0"
+date-released: 2026-12-25
 doi: 10.5281/zenodo.25583196
 url: "https://github.com/tchilzer2/capstone-turn"
 repository-code: "https://github.com/tchilzer2/capstone-turn"

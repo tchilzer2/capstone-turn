@@ -75,6 +75,12 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - **The Family Multiplier Law (proved, 0 exceptions):** two loops of one prime whose starts differ by ×c are tied by s′ = c·s − (c + k − 1)·p, sector by sector. ×(−1), ×(±3) and ×(±5) tie every start of every prime by one fixed relation, splitting the half-turn into its 6-part (×−5) and its 9-part (×5). ×2 pairs never Hit together. The tick is the ×10 case, which gives back the hold digits.
 - **What causes the locks:** counting (two words always lie on a line), the universal family multipliers, and loop-specific multipliers (the failed prediction: for 157, ×29 and ×70 lock every start in the loop of 1/157 and none in the other loop).
 
+**Rounds 9 and 10** (2026-12-25, in [`rounds-9-10/`](rounds-9-10/); 12 of 14 and 11 of 11 held)
+- **The 9's own −1 on qubits (Swap-Sign Readout):** centered on the still point, the trit flips sign at the half-turn, and that sign reads out as one certain bit after a quantum Fourier transform: 92.9% correct on a simulated IBM device.
+- **Why short loops are all-or-nothing (Block Law):** a 0 or a 9 freezes the reading, so ticks come in blocks. Counted by blocks, the silent, no-still and all-still loops of all 137 primes whose 1/p repeats within 60 digits match chance exactly; counted by ticks, they don't come close.
+- **One-Block Law:** when a loop is one block, p mod 9 decides everything: silent (9091, 9901, the repunit prime R₁₉), every Hit on the still point (11, 101), or no Hit ever still (R₂₃).
+- These rounds also re-derived Laws 3, 4 and the 9-part of Law 6 without first re-reading this repository; those count as independent confirmations (see `rounds-9-10/README.md`).
+
 **All results, named and credited:** see [`LAWS.md`](LAWS.md).
 
 **Early work** (`docs/early-work/`): where these ideas sit in the March 2026 notebook and the 2026 corpus, and the proposal that *h* is a shadow.
@@ -91,6 +97,7 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS_6.md`, `RESULTS_6.md`, `study6.py` | Round 6 |
 | `PREDICTIONS_7.md`, `RESULTS_7.md`, `study7.py` | Round 7 and the full re-check (`explore/independent_check.py`) |
 | `PREDICTIONS_8.md`, `RESULTS_8.md`, `study8.py` | Round 8 (`explore/sector_law.py` is its exploratory census) |
+| `rounds-9-10/` | Rounds 9 and 10 (the 9-level, still loops, blocks) with their own README, pre-registration commits on branch `family-phase-r3-r4` |
 | `THE_MODEL.md` | The cohesive model: what κ is, the laws, the tie to Planck's constant, what is new, open questions and tests |
 | `LAWS.md` | The register of laws, with credit and new-vs-borrowed |
 | `results*.json`, `explore_after.json`, `run*.log` | Raw outputs |
