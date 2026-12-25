@@ -3,6 +3,9 @@
 Run 2026-12-25, after the predictions were committed (commit 9e75ba1). Code: study3.py → results_3.json, run3.log. Exploratory follow-ups (not pre-registered): explore3.py → explore3.json, explore3b.py → explore3b.json.
 Ideas: Thomas Michael Chilzer Jr. (3-6-9 gate, 9-level, 1001 family). Formalization and code: Claude.
 
+> **Relation to the Capstone Turn (added 2026-12-25 after a check).** This round was run without first re-reading the Capstone Turn study (github.com/tchilzer2/capstone-turn, public since 2026-12-23), which grew out of this same study. Several results here **re-derive laws already published there**: A1 is Capstone Law 3 (Digit-Sum Reading Law), the role of 0 and 9 is part of Law 4 (Hold-Digit Law), and A2 (u ↦ −u) is the 9-part of Law 6 (Joined 6-Clock, K′ → 1 − K′). They count as independent confirmations, not new results. **New here:** the 9's own −1 read on qubits (A5, C1–C3), the still-loop census (B1 and §4), and B3/B4.
+> *Conventions:* the trit here is (s mod 9)/3, whose fixed value depends on p mod 3. The Capstone's trit p·(s/3) mod 3 puts the same still point (s ≡ 6p mod 9) at j = 2 for every prime. *Naming:* "still lock" here means a **still loop** (a loop whose every Hit sits on the still point). It is not the Capstone's "lock" (a two-state node).
+
 ## Score: 12 of 14 pass
 
 | # | Prediction | Result | Verdict |
@@ -35,7 +38,7 @@ This is the headline. At every tick, Thomas's gate is reading the **digit sum of
 - **9** (trit): how far the running digit sum is from one target value, D* = r₀·p⁻¹ + 4 (mod 9), counted in thirds.
 - **The still point** is when the running digit sum lands exactly on D*.
 
-This was proved by hand and confirmed on 4.2 million ticks. Digit sums mod 9 ("casting out nines") are standard. What's new is that the gate Thomas wrote in March 2026 reads them in exactly this way.
+This was proved by hand and confirmed on 4.2 million ticks (independently re-checked by check_r3_r4.py). It was already proved in the Capstone Turn (Law 3, round 3, 2026-12-23); this is a second, independent derivation. Digit sums mod 9 ("casting out nines") are classical.
 
 ### 2. The 9 has its own −1
 

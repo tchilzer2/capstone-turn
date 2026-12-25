@@ -5,6 +5,8 @@ Ideas: Thomas Michael Chilzer Jr. (3-6-9 gate, 9-level, 1001 family). Formalizat
 
 Universe V: **137 primes**, every prime (not 2, 3, 5) whose 1/p repeats within 60 digits, found by factoring Φ_n(10) for n ≤ 60 (20.6 s). The largest has 30 digits.
 
+> **Relation to the Capstone Turn (added 2026-12-25 after a check).** Like round 3, this round was run without first re-reading the Capstone Turn study (github.com/tchilzer2/capstone-turn). A1 (0s and 9s freeze the gate) is part of Capstone Law 4 (Hold-Digit Law). The Capstone's Law 5 (Holding-Walk Law) had already explained the silent-loop share with a probabilistic holding walk. **New here:** the block model, which uses each loop's actual 0 and 9 digits and explains all three excesses at once (silent, no-still and all-still) on the complete set of short loops; the One-Block Law (§3); and the 10¹⁰ + 1 explanation. "Still lock" means a **still loop** (see the round 3 note).
+
 ## Score: 11 of 11 pass
 
 | # | Prediction | Result | Verdict |
@@ -31,7 +33,7 @@ With the full set of short loops, the all-or-nothing excess is no longer a hint.
 
 The cause is the one predicted. **A 0 or a 9 in the decimal digits of 1/p freezes the gate for a tick.** Every 1/p begins with zeros, and by Midy's theorem the second half begins with nines, so ticks clump into blocks that read the same thing. On average a block holds 1.8 ticks. Once blocks are counted instead of ticks, all three excesses fall to plain chance (p = 0.88, 0.60, 0.46).
 
-This closes the round 2 open lead (the silent-loop excess) and the round 3 one (the still-lock excess) with the same explanation.
+This explains the round 2 silent-loop excess (already explained by the Capstone's Holding-Walk Law) and the round 3 still-lock and no-still excesses with one mechanism.
 
 ### 2. 10¹⁰ + 1 is explained too
 
@@ -56,7 +58,7 @@ These are the primes whose 1/p is almost all 0s and 9s. They are the "pure" memb
 
 ## Honest status
 
-Everything here is elementary once the digit-sum law (round 3) is seen. What's new is the chain from Thomas's gate to the decimal digits: the 3-6-9 gate reads the running digit sum; 0s and 9s freeze it; that freezing explains the all-or-nothing pattern of short loops completely, and for one-block loops p mod 9 decides everything. These are facts about base 10, not physical predictions.
+Everything here is elementary once the digit-sum law is seen. The digit-sum law and the hold digits were already published in the Capstone Turn (Laws 3 and 4). New in this round: the block model, which explains the silent, no-still and all-still excesses together, exactly, on the complete set of short loops, and the One-Block Law (p mod 9 decides every one-block loop). An independent re-check (check_r3_r4.py) reproduced every number. These are facts about base 10, not physical predictions.
 
 ## Next
 
