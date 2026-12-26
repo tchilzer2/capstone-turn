@@ -1,0 +1,63 @@
+{
+ "cofactor_max": 10000000,
+ "period_max": 1000,
+ "primality_tests": 3253,
+ "primes_found": 3,
+ "silent_multi_unit": [],
+ "all_found": [
+  {
+   "side": "10^T-1",
+   "T_exp": 6,
+   "m": 76923,
+   "p": "13",
+   "T": 6,
+   "N": 2,
+   "blocks": 2,
+   "units": 1,
+   "units09": 2,
+   "hits": 0,
+   "still": 0,
+   "silent": true,
+   "alt": true,
+   "P": 1.0,
+   "pmod3": 1,
+   "pmod9": 4
+  },
+  {
+   "side": "10^T-1",
+   "T_exp": 10,
+   "m": 1099989,
+   "p": "9091",
+   "T": 10,
+   "N": 2,
+   "blocks": 2,
+   "units": 1,
+   "units09": 1,
+   "hits": 0,
+   "still": 0,
+   "silent": true,
+   "alt": true,
+   "P": 1.0,
+   "pmod3": 1,
+   "pmod9": 1
+  },
+  {
+   "side": "10^T-1",
+   "T_exp": 8,
+   "m": 1369863,
+   "p": "73",
+   "T": 8,
+   "N": 2,
+   "blocks": 2,
+   "units": 1,
+   "units09": 3,
+   "hits": 0,
+   "still": 0,
+   "silent": true,
+   "alt": true,
+   "P": 1.0,
+   "pmod3": 1,
+   "pmod9": 1
+  }
+ ]
+}

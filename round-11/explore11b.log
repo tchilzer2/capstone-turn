@@ -1,0 +1,6 @@
+minus side done 3.9 s, primality tests: 3015
+plus side done 8.3 s, primality tests: 3253
+primes found: 3 silent: 3 silent with >1 unit: 0
+{'side': '10^T-1', 'm': 76923, 'T': 6, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 4} 13
+{'side': '10^T-1', 'm': 1099989, 'T': 10, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9091
+{'side': '10^T-1', 'm': 1369863, 'T': 8, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 73

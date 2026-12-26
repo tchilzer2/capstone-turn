@@ -1,0 +1,18 @@
+minus side done 7.9 s, primality tests: 3111
+plus side done 9.6 s, primality tests: 4278
+primes found: 15 silent: 15 silent with >1 unit: 0
+{'side': '10^T-1', 'm': 9, 'T': 19, 'N': 0, 'units': 1, 'silent': True, 'pmod9': 1} 1111111111111111111
+{'side': '10^T-1', 'm': 369, 'T': 5, 'N': 0, 'units': 1, 'silent': True, 'pmod9': 1} 271
+{'side': '10^T-1', 'm': 76923, 'T': 6, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 4} 13
+{'side': '10^n+1', 'm': 11, 'T': 10, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9091
+{'side': '10^n+1', 'm': 11, 'T': 14, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 909091
+{'side': '10^n+1', 'm': 11, 'T': 38, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 909090909090909091
+{'side': '10^n+1', 'm': 11, 'T': 62, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 909090909090909090909090909091
+{'side': '10^n+1', 'm': 11, 'T': 106, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9090909090909090909090909090909090909090
+{'side': '10^n+1', 'm': 11, 'T': 134, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9090909090909090909090909090909090909090
+{'side': '10^n+1', 'm': 11, 'T': 586, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9090909090909090909090909090909090909090
+{'side': '10^n+1', 'm': 17, 'T': 16, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 7} 5882353
+{'side': '10^n+1', 'm': 77, 'T': 6, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 4} 13
+{'side': '10^n+1', 'm': 101, 'T': 12, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 9901
+{'side': '10^n+1', 'm': 137, 'T': 8, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 73
+{'side': '10^n+1', 'm': 10001, 'T': 24, 'N': 2, 'units': 1, 'silent': True, 'pmod9': 1} 99990001

@@ -293,7 +293,7 @@ In this model, as in quantum measurement, the question is chosen before the answ
 1. **A physical prediction.** Is there a system whose observable behaviour would differ if its closed turns carry κ's inner structure (the still point, the four symmetries, the ×2 silence)?
 2. **The four symmetries.** The family realizes exactly the four symmetries of Z₆ that keep the still pair, splitting the half-turn into a 6-part and a 9-part. Does this have a physical counterpart?
 3. **Loop-specific locks.** Is there a closed rule for which loops lock under the multipliers beyond ±1, ±3 and ±5 (e.g. ×29 and ×70 for 157)?
-4. **Silent primes.** The holding walk predicts *how many* loops are silent. Is there a rule for *which* primes are silent at their own 1/p (13, 73, 271, 9091, 9901, …)?
+4. **Silent primes.** The holding walk predicts *how many* loops are silent. Is there a rule for *which* primes are silent at their own 1/p (13, 73, 271, 9091, 9901, …)? *Answered in round 11 (LAWS row 16):* silent exactly when p ≡ 1 (mod 3) and the non-hold digits of 1/p alternate class 1, class 2, starting with class 1. **Still open:** is every silent prime a single Hit unit? All 22 found so far are.
 5. **The literature.** A specialist's view on where the Balance Law sits among known character-sum results.
 
 ---
@@ -312,7 +312,7 @@ The hardware tests check quantum devices against answers known exactly in advanc
 
 ## 9. Method and record
 
-There have been eight rounds. Each was pre-registered and committed before its run, and every score is reported as written:
+There have been eleven rounds. Each was pre-registered and committed before its run, and every score is reported as written:
 
 | Round | Score | Note |
 |---|---|---|
@@ -324,12 +324,15 @@ There have been eight rounds. Each was pre-registered and committed before its r
 | 6 | 4/5 | |
 | 7 | 4/5 | |
 | 8 | 4/5 | one item was untested, because the fresh primes produced no case of it |
+| 9 | 12/14 | in `rounds-9-10/` |
+| 10 | 11/11 | in `rounds-9-10/` |
+| 11 | 9/10 | in `round-11/`; one pass (B2) tested nothing, stated in its results |
 
 - The failures are kept and explained in each RESULTS file.
 - On 2026-12-23 every round was re-run from a clean copy with identical outputs, and the core laws were re-checked by independent code.
 - One earlier statement was corrected in that re-check (LAWS.md, Corrections).
 
-**Reproduce:** `python study.py` … `python study8.py` (Python 3, numpy; qiskit for round 2). Repository: github.com/tchilzer2/capstone-turn.
+**Reproduce:** `python study.py` … `python study8.py`, then `rounds-9-10/` and `round-11/` (Python 3, numpy; qiskit for round 2). Repository: github.com/tchilzer2/capstone-turn.
 
 **Earlier work by the author:** the 1/7 Explorer reading and Hit rule (DOI 10.5281/zenodo.24639104), and the Rotational Relationship Lab (DOIs 10.5281/zenodo.24737534 and 10.5281/zenodo.24791734).
 

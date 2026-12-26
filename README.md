@@ -81,6 +81,11 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 - **One-Block Law:** when a loop is one block, p mod 9 decides everything: silent (9091, 9901, the repunit prime R₁₉), every Hit on the still point (11, 101), or no Hit ever still (R₂₃).
 - These rounds also re-derived Laws 3, 4 and the 9-part of Law 6 without first re-reading this repository; those count as independent confirmations (see `rounds-9-10/README.md`).
 
+**Round 11** (2026-12-25, in [`round-11/`](round-11/); 9 of 10 held): *which primes are silent?*
+- **The rule:** ignore the hold digits 0, 3, 6, 9 in 1/p. The prime is silent exactly when p ≡ 1 (mod 3) and the other digits alternate between {1, 4, 7} and {2, 5, 8}, starting with {1, 4, 7}. So 1/13 = 0.076923… (7 then 2) is silent, and 1/7 = 0.142857… is not.
+- **One-Unit Silence Law:** when those digits are a single mirror pair, p mod 3 alone decides. Every prime (10ⁿ + 1)/(10ʲ + 1) with n/j odd is silent (13 found with n ≤ 500, up to 292 digits). The repunit primes went exactly as predicted from L mod 9, up to R₂₇₀₃₄₃ (a loop of 270,343 ticks).
+- **Open (conjecture):** all 22 silent primes found so far are a single unit, and a hunt for a two-unit silent prime (period ≤ 1000, cofactor ≤ 10⁷) found none.
+
 **All results, named and credited:** see [`LAWS.md`](LAWS.md).
 
 **Early work** (`docs/early-work/`): where these ideas sit in the March 2026 notebook and the 2026 corpus, and the proposal that *h* is a shadow.
@@ -98,12 +103,13 @@ In Thomas's account, 1/7 was given to him in one instant of understanding, throu
 | `PREDICTIONS_7.md`, `RESULTS_7.md`, `study7.py` | Round 7 and the full re-check (`explore/independent_check.py`) |
 | `PREDICTIONS_8.md`, `RESULTS_8.md`, `study8.py` | Round 8 (`explore/sector_law.py` is its exploratory census) |
 | `rounds-9-10/` | Rounds 9 and 10 (the 9-level, still loops, blocks) with their own README, pre-registration commits on branch `family-phase-r3-r4` |
+| `round-11/` | Round 11 (which primes are silent), with its own README |
 | `THE_MODEL.md` | The cohesive model: what κ is, the laws, the tie to Planck's constant, what is new, open questions and tests |
 | `LAWS.md` | The register of laws, with credit and new-vs-borrowed |
 | `results*.json`, `explore_after.json`, `run*.log` | Raw outputs |
 | `docs/early-work/` | The review of the earliest work and the Planck extraction |
 
-Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py`, `python study6.py`, `python study7.py`, `python study8.py` (Python 3, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
+Run: `python study.py`, `python study2.py`, `python study3.py`, `python study4.py`, `python study5.py`, `python study6.py`, `python study7.py`, `python study8.py`, `python rounds-9-10/study3.py`, `python rounds-9-10/study4.py`, `python round-11/study11.py` (Python 3, sympy for rounds 10–11;, numpy, qiskit, qiskit-aer, qiskit-ibm-runtime).
 
 ## License and credit
 
