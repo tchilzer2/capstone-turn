@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 .zenodo-metadata.json
+.zenodo-loose.txt
